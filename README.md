@@ -2,11 +2,11 @@
 
 # Helper for Jekyll
 
-Work on your Jekyll site in the IDE: posts, drafts, front matter, images, and deploy setup. One-time purchase, no subscription. Also one-click gem install, a media gallery, quality checks, and live preview. No AI.
+Pay once, no subscription: deploy setup, image tools, and front matter forms for your Jekyll site. Also one-click gem install, a media gallery, quality checks, and live preview.
 
 ![Helper for Jekyll](docs/images/01-overview.png)
 
-Helper for Jekyll has no AI and no subscription. It works offline. The addon list falls back to a built-in list, and addon install needs Ruby and Bundler.
+Helper for Jekyll has no subscription. It works offline. The addon list falls back to a built-in list, and addon install needs Ruby and Bundler.
 
 This repository takes issues only. It holds no source code. The plugin is a paid plugin from [AIVory](https://aivory.net).
 
